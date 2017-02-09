@@ -29,5 +29,4 @@ I worked with an ESP-01 with a 1M flash module, but these instructions should be
 * The ESP8266 is a bit more tricky to program than an a typical arduino. If you have experience working with the pro mini, or another style that requires a TTL adapter (like the FTDI), then you'll have a bit less to deal with here.
 * The ESP8266 are typically packaged with the ESP8266 system-on-chip itself along with some kind of companion flash module, the ESP8266 itself has an internal rom that can boot in a few different modes, most notably a mode to write to the flash module and another one to boot from it
 * Esptool (https://github.com/espressif/esptool) is a very helpful utility and can assist in diagnostics and erasing the flash on the ESP board. The easiest way to install it is to get python with pypi and run 'pip install esptool'
-* <flash mode boot instructions>
-* <arduino compilation and upload instructions>
+* _to be continued..._
